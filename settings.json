@@ -1,0 +1,148 @@
+{
+  "editor.inlineSuggest.enabled": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  "editor.fontFamily": "Fira Code",
+  "editor.fontSize": 17,
+
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": true,
+    "markdown": true,
+    "scminput": false,
+    "yaml": false,
+    "javascript": true,
+    "typescript": true
+  },
+  "json.maxItemsComputed": 500000,
+  "tabnine.experimentalAutoImports": true,
+  "editor.foldingMaximumRegions": 50000,
+  "lldb.library": "/Applications/Xcode.app/Contents/SharedFrameworks/LLDB.framework/Versions/A/LLDB",
+  "terminal.integrated.useWslProfiles": false,
+  "kotlin.languageServer.enabled": false,
+  "kotlin.debugAdapter.enabled": false,
+  "git.autofetch": true,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.autopep8"
+  },
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.rulers": [80],
+    "editor.selectionHighlight": false,
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  },
+  "dart.debugExternalPackageLibraries": false,
+  "dart.debugSdkLibraries": false,
+  "prettier.singleQuote": true,
+  "prettier.jsxSingleQuote": true,
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "off"
+  },
+  "prettier.trailingComma": "none",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "rust-analyzer.joinLines.removeTrailingComma": false,
+  "gitlens.gitCommands.search.showResultsInSideBar": false,
+  "editor.language.colorizedBracketPairs": [],
+  "hardhat.telemetry": true,
+  "redhat.telemetry.enabled": true,
+  "[yaml]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.mat": "default",
+    "*.class": "decompiled.javaClass",
+    "*.db": "default"
+  },
+  "editor.fontLigatures": true,
+  "editor.fontWeight": "normal",
+  "gitlens.codeLens.dateFormat": "",
+  "rust-analyzer.check.overrideCommand": null,
+  "cmake.configureSettings": {},
+  "github.copilot.editor.enableAutoCompletions": true,
+  "[csharp]": {
+    "editor.defaultFormatter": "ms-dotnettools.csharp"
+  },
+  "lldb.launch.expressions": "native",
+  "workbench.layoutControl.enabled": false,
+  "makefile.configureOnOpen": true,
+  "go.toolsManagement.autoUpdate": true,
+  "[kotlin]": {},
+  "files.associations": {
+    "*.rs": "rust"
+  },
+  "[rust]": {
+    "editor.semanticHighlighting.enabled": false,
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.suggest.showMethods": true,
+    "editor.formatOnSave": true
+    // Suggest `self` methods in impl blocks
+  },
+  "rust-analyzer.inlayHints.enable": true,
+  "rust-analyzer.inlayHints.typeHints": true, // Show type hints
+  "rust-analyzer.completion.autoimport.enable": true,
+  "rust-analyzer.completion.autoself.enable": true, // Method completions in impls
+  "rust-analyzer.checkOnSave": true,
+  "rust-analyzer.diagnostics.enable": true,
+  "rust-analyzer.hover.actions.enable": true, // Hover actions
+  "rust-analyzer.hover.documentation.enable": true, // Hover docs
+  "editor.suggest.showMethods": true, // Prioritize methods
+  "editor.triggerSuggestOnDot": true,
+  "mssql.connectionGroups": [
+    {
+      "name": "ROOT",
+      "id": "AB41BBAE-08FB-4CA0-936C-A2B1DF634E8C"
+    }
+  ],
+  "mssql.connections": [],
+  "workbench.editor.empty.hint": "hidden",
+  "RadonIDE.panelLocation": "tab",
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "workbench.iconTheme": "material-icon-theme",
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "docker.extension.enableComposeLanguageServer": false,
+  "json.schemas": [
+    {
+      "fileMatch": ["/.docx.json"],
+      "url": "https://raw.githubusercontent.com/Mehdi-Verfaillie/docx/main/src/config/.docx.schema.json"
+    }
+  ],
+  "dart.flutterSdkPath": "/Users/chukwuebuka/Developement/flutter",
+  "workbench.colorTheme": "Atom One Dark",
+  "claudeCode.preferredLocation": "panel",
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "chat.customAgentInSubagent.enabled": true,
+  "workbench.settings.applyToAllProfiles": [
+    
+  ]
+}
